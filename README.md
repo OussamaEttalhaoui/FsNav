@@ -1,6 +1,6 @@
-# 📍 FsNav - Faculty Navigation Mobile Application
+#  FsNav - Faculty Navigation Mobile Application
 
-## 📱 Overview
+## Overview
 
 **FsNav** is a mobile application developed to simplify navigation inside a university faculty.
 
@@ -10,7 +10,7 @@ Built with **React Native and Expo**, the application integrates **Google Maps A
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Provide a digital map of the faculty.
 - Facilitate access to different campus locations.
@@ -19,7 +19,7 @@ Built with **React Native and Expo**, the application integrates **Google Maps A
 
 ---
 
-## ✨ Features
+##  Features
 
 ### 🗺️ Interactive Map
 - Display the faculty map using Google Maps.
@@ -33,7 +33,7 @@ Built with **React Native and Expo**, the application integrates **Google Maps A
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 FsNav
@@ -54,7 +54,7 @@ FsNav
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - **React Native**
 - **Expo**
@@ -66,7 +66,7 @@ FsNav
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Clone the repository:
 
@@ -89,15 +89,3 @@ npx expo start
 
 ---
 
-## 🔮 Future Improvements
-
-- Dynamic locations management using Firebase/Firestore.
-- Search functionality for places.
-- Route guidance between locations.
-- Indoor navigation support.
-
----
-
-## 👨‍💻 Author
-
-**Oussama ETTALHAOUI**
